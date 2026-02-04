@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Custom dark theme */
+:root {
+  --color-black: #000000;
+  --color-neon-green: #00ff00;
+  --color-slate-gray: #64748b;
+  --color-dark-gray: #1a1a1a;
+  --color-light-gray: #e5e7eb;
+}
+
+/* Smooth scrolling and transitions */
+a {
+  transition: color 0.3s ease;
+}
+
+/* Neon green accent styling */
+.neon-accent {
+  color: var(--color-neon-green);
+  text-shadow: 0 0 10px var(--color-neon-green);
+}
+
+.neon-border {
+  border-color: var(--color-neon-green);
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+}
+
+/* Hover effects */
+.hover-neon:hover {
+  color: var(--color-neon-green);
+  text-shadow: 0 0 10px var(--color-neon-green);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-neon-green), #00cc00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
